@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+    <link href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap5.min.css" rel="stylesheet" />
+    <title>Document</title>
+  </head>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Montserrat, Arial, sans-serif;
+    }
+    .container {
+      width: fit-content;
+      position: relative;
+      margin-top: 20px;
+      background-color: lightblue;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-around;
+    }
+    .step {
+      padding: 0;
+      margin: 0;
+      height: auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 0;
+      margin: 0;
+      background-color: transparent;
+    }
+    .step__circle {
+      z-index: 2;
+      padding: 0;
+      margin: 0;
+      width: 50px;
+      height: 50px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      border-radius: 50%;
+      background-color: green;
+      border: 1px solid black;
+    }
+
+    .step__description {
+      width: 188px;
+      height: auto;
+      text-align: center;
+    }
+
+    .step__description > span {
+      font-size: 14px;
+    }
+    .line {
+      z-index: 1;
+      position: absolute;
+      padding: 0;
+      margin: 0;
+      top: 26px;
+      width: 65%;
+      height: 1px;
+      border: 2px dashed black;
+    }
+  </style>
+  <body>
+    <div class="container">
+      <div class="step">
+        <p class="step__circle">
+          <span>1</span>
+        </p>
+        <p class="step__description">
+          <span>Ktoś użył Twojego numeru PESEL np. podczas podpisania umowy abonamentowej z firmą telekomunikacyjną</span>
+        </p>
+      </div>
+
+      <p class="line"></p>
+
+      <div class="step">
+        <p class="step__circle">
+          <span>1</span>
+        </p>
+        <p class="step__description">
+          <span>Firma lub instytucja sprawdza Twój PESEL w bazie KRD BIG S.A.</span>
+        </p>
+      </div>
+
+      <div class="step">
+        <p class="step__circle">
+          <span>1</span>
+        </p>
+        <p class="step__description">
+          <span>Natychmiastowo otrzymujesz powiadomienie z informacją, kto sprawdza Twoje dane.</span>
+        </p>
+      </div>
+    </div>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" crossorigin="anonymous" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"></script>
+  </body>
+</html>
